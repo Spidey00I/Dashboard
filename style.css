@@ -1,0 +1,109 @@
+nav ul {
+  list-style: none;     /* bullets hatane ke liye */
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: row;  /* vertical align */
+  gap: 10px;              /* items ke beech space */
+  justify-content: flex-end;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: black;
+}
+nav ul li a:hover {
+  color: blue;          /* hover par color change */
+}
+h1 {
+  text-align: center;   /* heading ko center align karne ke liye */
+}
+p {
+  text-align: center;   /* paragraph ko center align karne ke liye */
+  font-size: 1.2em;     /* font size thoda bada karne ke liye */
+}
+button  {
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  border: none;
+  color: white;
+  padding: 12px 25px;
+  margin: 10px auto;
+  display: block;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 30px;     /* gol shape */
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #43e97b, #38f9d7);
+  transform: scale(1.05);   /* thoda bada hoga hover pe */
+  box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+nav {
+  background: #4facfe;          /* navbar ka background */
+  padding: 15px 30px;           /* upar niche / left right space */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1); /* halka shadow */
+}
+
+nav ul {
+  list-style: none;  
+  margin: 0;
+  padding: 0;
+  display: flex;                /* items ek line me */
+  justify-content: center;      /* center me align */
+  gap: 30px;                    /* items ke beech gap */
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+  font-weight: 600;
+  transition: 0.3s;
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+
+nav ul li a:hover {
+background: linear-gradient(135deg, #43e97b, #38f9d7);
+  transform: scale(1.05);   /* thoda bada hoga hover pe */
+  box-shadow: 0 6px 15px rgba(0,0,0,0.3);             /* hover pe color ulta ho jayega */
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  min-height: 100vh;   /* poora screen cover kare */
+}
+footer {
+  background: #222;                /* dark background */
+  padding: 15px 30px;
+  box-shadow: 0 -4px 10px rgba(0,0,0,0.2); /* upar ki taraf shadow */
+}
+
+footer ul {
+  list-style: none;  
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;         /* center align */
+  gap: 30px;
+}
+
+footer ul li a {
+  text-decoration: none;
+  color: #ddd;
+  font-size: 16px;
+  transition: 0.3s;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+footer ul li a:hover {
+  background: #4facfe;
+  color: white;
+}
+
